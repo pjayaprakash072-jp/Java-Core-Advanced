@@ -913,3 +913,14 @@
     delete()                :- Deletes the file.
     mkdir()                 :- Creates a directory.
     isDirectory()           :- Checks whether it is a directory.
+  2. FileWriter 
+    - Write text into file.
+    Imp methods
+    Method                   Purpose
+    ---------------------------------------------------
+    new FileWriter(file)        :- Creates a FileWriter to write data into file(overrides existing dats).
+    new FileWriter(file,true)   :- Creates a FileWriter to write data into file(preserve existing content).
+    write()                     :- Writes given text into the file, can't suppoort chanining.
+    append()                    :- Adds new text at the end of the existing content, can suppoort chaining like append().append()....
+    flush()                     :- Forces any temporarily stored data to be written into the file immediately.
+    close()                     :- Closes the FileWriter and releases its resources.
