@@ -947,3 +947,13 @@
     newLine()                 :- Adds a line Seperator.
     flush()                   :- Forces buffered data to the underlying writer.
     close()                   :- Flushes remaining data and closes the writer.
+  5. BufferReader     Refer: JavaIoBReader.java
+  - Reads text from a file efficiently by temporarily storing data in a memory buffer instead of Reading directly character by character.
+    Imp methods
+    Method                      Returns               Purpose
+    ------------------------------------------------------
+    read()                      :- int            :- Reads one character.
+    readLine()                  :- String         :- Reads one comeplete line as string.
+    lines()                     :- Stream<String> :- Returns all lines as a stream.
+    Files.readString(path)      :- String         :- Reads entiere content at onece.
+    colse()                         -             :- Closes the reader.
