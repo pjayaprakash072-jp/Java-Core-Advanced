@@ -924,3 +924,17 @@
     append()                    :- Adds new text at the end of the existing content, can suppoort chaining like append().append()....
     flush()                     :- Forces any temporarily stored data to be written into the file immediately.
     close()                     :- Closes the FileWriter and releases its resources.
+  3. FileReader
+    - FileReader is a java class used to read text data from a file character by character.
+    Imp methods
+    Method                  Purpose
+    --------------------------------------------------
+    read()                  :- Reads 1 character at a time. Returns -1 when the file ends.
+    close()                 :- close the file reader.
+    - to read entire content at onece se use static class,
+    Files.readString(file_path)
+    ex: Stirng content = Files.readString(path.of("demo.txt"));
+                        (or)
+        String content = Files.readString(file.toPath()); where file => File file = new File("demo.txt");
+
+        Files.readAllLines(path) - Reads all lines into List<String>
