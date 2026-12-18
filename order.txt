@@ -1,0 +1,4 @@
+Welcome to FoodStack
+Learning file writer
+This text is appended. 
+abc

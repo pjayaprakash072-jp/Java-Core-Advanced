@@ -8,7 +8,6 @@ public class ListInterface {
     List<Integer> l = new ArrayList<>(5);
     l.addAll(Arrays.asList(1,2,3,5,6,6,7,9)); // collection method;
 
-
     l.add(0,5);     // it is there in only List (I);
 
     l.get(0);                                  // gets ele at index 0.

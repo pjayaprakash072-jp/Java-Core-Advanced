@@ -885,3 +885,31 @@
       return student;
     }
     -> spring automatically covert incoming JSON into a record object.
+
+20. Java.io Package
+  - the java.io Package in java is used to perform the input/output operations.
+    - Input: Reading data from a file, keyboard, or another source.
+    - Output: Writing data to a file, console or another deistination.
+  1. Important Classes
+  Class                       Purpose
+  -------------------------------------
+  . File              :- Create, delete, and get information about files and directories.
+  . FileWriter        :- Write text into a file.
+  . FileReader        :- Reads text from a file.
+  . BufferWriter      :- Write text efficiently using buffering.
+  . BufferReader      :- Reading text efficiently using buffering.
+  . PrintWriter       :- Write formatted text into a file.
+  . IOException       :- Handles input/output exceptions.
+  1. File      Refer: javaIoFile.java
+    - the File class is used to create and manage the files and directories.
+    IMP methods
+    Method                  Purpose
+    ---------------------------------------------------
+    createNewFile()         :- Creates new file.
+    exists()                :- Checks wether the files exists.
+    getName()               :- Returns filename.
+    getAbsolutePath()       :- Returns complete file path.
+    length()                :- Returns file size in bytes.
+    delete()                :- Deletes the file.
+    mkdir()                 :- Creates a directory.
+    isDirectory()           :- Checks whether it is a directory.
