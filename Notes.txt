@@ -938,3 +938,12 @@
         String content = Files.readString(file.toPath()); where file => File file = new File("demo.txt");
 
         Files.readAllLines(path) - Reads all lines into List<String>
+  4. BufferWriter     Refer: JavaIoBWriter.java
+  - BufferWriter is used to write text into a file efficiently by temporarily storing data in a memory buffer before sending it to file.
+    Imp methods
+    Method                    Purpose
+    -----------------------------------------------------  
+    write()                   :- Adds text to the buffer.
+    newLine()                 :- Adds a line Seperator.
+    flush()                   :- Forces buffered data to the underlying writer.
+    close()                   :- Flushes remaining data and closes the writer.
