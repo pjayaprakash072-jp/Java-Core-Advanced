@@ -957,3 +957,20 @@
     lines()                     :- Stream<String> :- Returns all lines as a stream.
     Files.readString(path)      :- String         :- Reads entiere content at onece.
     colse()                         -             :- Closes the reader.
+21. static and not-static block(intstace initialization block)    Refer: StaticInstanceBlock.java
+  1. Static block
+    - A static block is a block of code declared using the "static" keyword. It executes only once when the class is loaded into memory.
+    - syntax:
+      static{
+        // code 
+      }
+  - static block executs only once, when the class i initiallized.
+  2. Non-static block(Instance Initialization Block)
+    - A non-static block is block without "static" keyword. 
+    - syntax:
+      {
+        // code 
+      }
+    - It executes every time an object is created.
+    - Executes before the constructor.
+
