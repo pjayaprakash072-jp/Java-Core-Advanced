@@ -973,4 +973,23 @@
       }
     - It executes every time an object is created.
     - Executes before the constructor.
-
+22. @Annotations
+  - Annotations are metadata(extra info) added to java code.
+  - they start with @ symbol.
+  - they provide instructions or information to the compiler, JVM, or frameworks.
+  - they do not directly change the program's logic.
+  - Annotations help us apply common or reusable functionality without repeatedly writing the same code.
+  Advantages
+  1. Code reusability.
+  2. Less boilerplate code.
+  3. cleaner and readable code, and more.
+  Built-in Annotations
+  1. @override        :- Indicates a method overrides a parent method.
+  2. @Deprecated      :- Marks a method or class as outdated.
+  3. FunctionalInterface:- Ensures an interface has one abstract method.
+  Annotation Retention
+    - Defines how long an annotations is available.
+    Retention       meaning
+    SOURCE        Available only in source code.
+    CLASS         Stored in .cass file.
+    RUNTIME       Available at runtime.
