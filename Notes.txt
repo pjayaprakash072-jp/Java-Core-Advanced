@@ -2,16 +2,16 @@
   1. 1991: Java was started as a project called "Green Project" at "Sun Microsystems"
   2. Founder: Java was developed by a team led by "James Gosling".
   3. Original Name: Java was initially named "Oak"
-  4. Rason for Development:
+  4. Reason for Development:
     -> it was originally designed for electronic devices such as set-top boxes and other consumer electric devices.
-  5. 1995: "Oak" was renamed "JAVA" and oficially introuduced to the public.
+  5. 1995: "Oak" was renamed "JAVA" and officially introduced to the public.
   6. Main Goal: Java introduced the concept of 
               "Write Once, Run Anywhere(WORA)"
-    -> meaning the same "Compiled java program could run on different playforms with a compatable JVM"
+    -> meaning the same "Compiled java program could run on different platforms with a compatible JVM"
   7. 1996: JDK 1.0 was oficially released.
-  8. 2006: Sum Microsystems made much of Java's source code open source through the openJDK project.
+  8. 2006: Sun Microsystems made much of Java's source code open source through the openJDK project.
   9. 2010: "Oracle acquired Sun Microsystems and become the owner of Java."
-  10.2017: Java 9 introduced the Java Platform Module Sustem(JPMS).
+  10.2017: Java 9 introduced the Java Platform Module System(JPMS).
   11.2018: Java adopted a "Six-month release cycle"
     -> meaning new feature versions are generally released twice a year.
   12.2021: Java 17 was released as an LTS(Long-Term Support) version.
@@ -21,20 +21,20 @@
   ================================
   Original Name           - Oak
   Father of Java          - James Gosling
-  Developed by            - Sum Microsystems
+  Developed by            - Sun Microsystems
   First official release  - 1995(java): JDK 1.0 1996
   Current owner           - Oracle
   open-source
   implementation          - openJDK
   Main Principle          - Write Once, Run Anywhere (WORA)
   Release cycle           - Every 6 months. 
-1. JAVA DAILE USEFUL COMMANDS
+1. JAVA DAILY USEFUL COMMANDS
 ====================================================================
   1. JAVA version and Path 
     -> java --version                 - Displays the installed java version (JDK, JVM version) 
     -> javac --version                - Displays the installed java compiler version
     -> where.exe java                 - shows the path of java executable "java.exe" file in computer
-    -> where.exe javac                - shows the path of java compiler "javac.exe" fild in computer
+    -> where.exe javac                - shows the path of java compiler "javac.exe" file in computer
     -> echo %JAVA_HOME%               - shows the path configured in computer environmental variables.
   2. JAVA Compilation and Execution
     -> javac Main.java                - Compile java file
@@ -42,7 +42,7 @@
     -> java Main.java                 - Directly compile and run (java 11+)
     -> javac Main.java Hello.java     - Compiler more files.
     -> javac -d out Main.java         - compile into a output directory
-    -> java -cp out Main              - Run using class path 
+    -> java -cp ourawt Main              - Run using class path 
     -> java Main hello 123            - Run with arguments
   3. Bytecode and class file inspection (javap - java class file disassembler , informally java profiler)
     -> javap Main                     - Display clas info.
@@ -50,7 +50,7 @@
     -> javap -c Main                  - Display bytecode
     -> javap -p Main                  - Display private members
     -> javap -s Main                  - Display method descriptors(s -signature, like for int ->I(bytecode))
-    -> Format-Hex .\Main.clas         - to inspect ras class file bytes(PowerShell);
+    -> Format-Hex .\Main.clas         - to inspect raw class file bytes(PowerShell);
     - example combined
       -> javap -v -c Main 
   4. JAR COMMANDS (Java Archive)
@@ -60,7 +60,7 @@
           - jar                       - runs the jar tool
           --create                    - creates a new jar file
           --file app.jar              - Names the output file
-          --main.class Main           - specifies teh starting class
+          --main.class Main           - specifies the starting class
           Main.class                  - includes Main class
           Calculator.class            - includes Calculator.class 
           .                           - "." it is optional it means it includes every thing inside that directory.
@@ -71,30 +71,30 @@
         -> jar -tf app.jar
                            - -t       - list table of contents
                            - -f       - Specify the archive file.
-      4. EXtract JAR contents
+      4. Extract JAR contents
         -> jar -xf app.jar
                            - -x       - Extract ( we will get the .class form the .jar file)
-                           - -f       - Specify the archieve file.
+                           - -f       - Specify the archive file.
       5. 
     5. JShell(Java Shell)
       1. It is an interactive tool used to execute Java code directly, Introduced in "Java 9"
       2. No need to create ".java" file or write the "main()" method.
       3. Mainly used for "Testing" and "experimenting" with small code snippets
-      ->Enter into java shell type interminal-> JShell
+      ->Enter into java shell type in terminal-> JShell
       -> to get all available commands -> "/help"
-      exampels:
+      examples:
           jshell> 2+4        jshell> int a = 10;                   jshell>void sayHi(){
           $6                 jshell> int b = 9;                      ....> System.out.println("hello");}
                              jshell> System.out.print(a+b);        jshell>sayHi();
     6. JAVA DEBUGGING and MONITORING
-      -> jpx -l                       - list running java processes
+      -> jps -l                       - list running java processes
       -> jstack PID                   - Display thread dump
       -> jcmd PID GC.heap_info        - Display heap information
       -> jcmd PID help                - Display JVM diagnostic commands
-      -> jstart -gc PID               - Monitor garbage collection
+      -> jstat -gc PID                - Monitor garbage collection
 2. WORKING OF JAVA -JDK, JRE and JVM
 ====================================================================
-  -> when we write a java code, the computer cannot directly understnad the java code.
+  -> when we write a java code, the computer cannot directly understand the java code.
   -> so, java follows a process to convert our code into a format that the JVM can understand and execute.
   Process 
       java code(Main.java) 
@@ -104,29 +104,29 @@
       JVM executes the Bytecode.
       - java compiler (javac )  converts java  source code into Bytecode.
       - Bytecode stored in .class file
-      - Bytecode is playform independent, like the same Byte code can run  on differnt OS if a compatable JVM is available.
+      - Bytecode is platform independent, like the same Byte code can run  on different OS if a compatible JVM is available.
 
   1. JVM (Java Virtual Machine) 
-    - JVM is an abstract Virtual machine that provides run time evnironment to load, verify, and execute Java Bytecode(.class file).
+    - JVM is an abstract Virtual machine that provides run time environment to load, verify, and execute Java Bytecode(.class file).
       It act as a bridge between Java Bytecode and the operating system.
-      -> JVM is Platform dependent because each OS needs a compatable JVM.
+      -> JVM is Platform dependent because each OS needs a compatible JVM.
       -> JVM starts execution from the "main()" method of the specified main class.
       -> JVM loads other required classes whenever needed, Does not execute every class file at once.
       -> The "main()" method is "static", so JVM can invoke it without creating an object.
 
   2. JRE (Java Runtime Environment) - JVM + JAVA Class Libraries + Supporting Runtime Files.
-    - JRE is a software evnironment that provides all the necessary components to run java applications,
+    - JRE is a software environment that provides all the necessary components to run java applications,
       including JVM, Java class libraries, and supporting runtime files.
       -> JVM alone is not sufficient to run java applications
         - it needs Java libraries and supporting files.
-          ex: Sustem    -Predefined Java class
+          ex: System    -Predefined Java class
               out       -Predefined output stream
               println() -Predefined method
       -> JRE contains JVM, Java class libraries, and supporting files.
       -> JVM executes Java Bytecode (.class file).
       -> Java class libraries provide Predefined classes, methods, and functionalities.
 
-  3. JDK(Jaca Development Kit)             
+  3. JDK(java Development Kit)             
     - JDK is a software Development kit that provides the tools required
       develop(write), compile, debug, and run java applications.
       ->it includes
@@ -155,27 +155,27 @@
       s2.clg; // VIT-AP
     }
   }
-  -> "Student" is a class. it is lika a BLUEPRINT for createing Students.
+  -> "Student" is a class. it is like a BLUEPRINT for creating Students.
   -> Object:
     -> Student - Class (blueprint),
     -> s1 -> Reference variable.
     -> S2 -> Reference variable.
-    -> new Student() -> Creates ans object(instance).
+    -> new Student() -> Createsanobject(instance).
   -> instance variables(name,age)
     -> these variables belong to individual objects of the class.
   IMP:
-    -> JVM loads class only onece.
+    -> JVM loads class only once.
     -> and then it will created objects of it as needed.
   ------------------------------------------------------------------
   Instance variables             | static variables
   ------------------------------------------------------------------
-  ->Belong to objects.           | Bleong to the class
+  ->Belong to objects.           | Belong to the class
   ->Each object gets its own copy| Shared by all objects.
-  ->Delcared without static      | Delcared with "static"
+  ->Declared without static      | Declared with "static"
   ------------------------------------------------------------------
 4. Encapsulation
 ====================================================================
-  Binding variables and methods inside a class + restricting direct access to variables using "private" access modifire
+  Binding variables and methods inside a class + restricting direct access to variables using "private" access modifier
   providing controlled access through the public "getter" and "setter" methods.
 5. Inheritance  & polymorphism.
 ====================================================================
@@ -226,13 +226,13 @@
       a.sound();              // in run time it decides to run Dog class's sound();
 
 
-      a = new Cat();            // for reference a we are changing the address like replacing addres of "object Dog()" with new address of "object Cat()".
-      a.sound();              // in run time it decides to rung Cat class's sound();
+      a = new Cat();            // for reference a we are changing the address like replacing address of "object Dog()" with new address of "object Cat()".
+      a.sound();              // in run time it decides to run Cat class's sound();
 
     }
   }
   -> "sound()" and "a-instance" taking more forms.
-  . (compiletime polymorphism)OverLoading-> Same method name with different signature, which method to be execute decided at compile time.
+  . (compiletime polymorphism)Overloading-> Same method name with different signature, which method to be execute decided at compile time.
   . (Runtime polymorphism) Overriding-> Same method signature in parent and child, 
                                         decided at run time because same signature is there for parent and child, child method will be executed according to "Dynamic method Dispatch"
     -> Dynamic method Dispatch
@@ -241,10 +241,10 @@
 6. Packages && Access Modifiers.
 ====================================================================
   A "Package" in java is a collection of related classes, interfaces, enums, etc., grouped together.
-    . Group related classed togethere.
+    . Group related Classes to gethere.
     . Two packages can have classes with same name.
-    . code reusability-we can use classed from one package in another.
-    . packages work with access modifiers like "public","protected", and deafult.
+    . code reusability-we can use Classes from one package in another.
+    . packages work with access modifiers like "public","protected", and default.
   Types: Built-in(Predefined packages) , User-defined packages.
     1. Built-in Packages
       java.lang         - Basic java functionalities      -String, Math, Object
@@ -286,13 +286,13 @@
   same package subclass               ❌      ✅      ✅        ✅
   same package Non-subclass           ❌      ✅      ✅        ✅
   Different package subclass          ❌      ✅      ✅        ❌
-  Differnt package Non-subclass       ❌      ✅      ❌        ❌
+  different package Non-subclass      ❌      ✅      ❌        ❌
 7. Final keyword
 ====================================================================
   1. final variable
     ex final int pi = 3.14
        pi = 2.0 ❌
-       // final variable can't be changable.
+       // final variable can't be changeable.
   2. final class 
     ex: final class Calc{
       ....
@@ -313,9 +313,9 @@
   . In java Every thing is object oriented(99.99%), but that 0.01% is not
   . that 0.01 is premitive datatypes(int,float,char,...)
   . when we work with the collections like ArrayList, Set, HashMap... they store only objects.
-  . to convert the primitive datatypes into object, the wraper class comes in.
+  . to convert the primitive datatypes into object, the wrapper class comes in.
 
-   premitive datatype       |    wraper class
+   premitive datatype       |    wrapper class
    ----------------------------------------------------------------
               int           |    Integer
               char          |    Character
@@ -336,7 +336,7 @@
 
             Integer -> int (un-Boxing)
       int num4 = num2.intValue();
-      int num 5 = list.get(0); // auth-unboxing, actually ArrayList have the Wraper Integer objects.
+      int num 5 = list.get(0); // auth-unboxing, actually ArrayList have the wrapper Integer objects.
     }
   }
 9. Abstraction (hiding implementation details)
@@ -349,19 +349,19 @@
       -> we can restrict the object creation for the abstract class 
                       or
       -> we can't create object for the abstract class directly.
-      -> we can create object for abstract class indirecely using anonymous inner class.
+      -> we can create object for abstract class indirectly using anonymous inner class.
       -> suppose if a subclass of abstract class is not implemented all the methods in abstract class means its(subclass) also a abstract class.
    -------------------------------------
    -> WITHOUT "abstract"
    -------------------------------------
     class Atm{
       public void withdarw(int amt){
-        System.out.println("withdarw successfull:"+amt);
+        System.out.println("withdarw successful:"+amt);
       }
     }
     class Sbi{
       public void withdarw(int amt){
-        System.out.println("Sbi withdarw successfull:"+amt);
+        System.out.println("Sbi withdarw successful:"+amt);
       }
     }
     public class Main{
@@ -370,8 +370,8 @@
         a.withdarw(20);
       }
     }
-      -> actually Atm dies not have its own implementation of the withdarw, 
-      -> but childs like Sbi, Mahendra.... extended class have their own implementation.
+      -> actually Atm does not have its own implementation of the withdarw, 
+      -> but childs like Sbi, Mahindra.... extended class have their own implementation.
       -> we can create object directly, java allows it in inheritance.
    ----------------------------------------
    -> WITH "abstract"
@@ -381,7 +381,7 @@
     }
     class Sbi{
       public void withdarw(int amt){
-        System.out.println("Sbi withdarw successfull:"+amt);
+        System.out.println("Sbi withdarw successful:"+amt);
       }
     }
     public class Main{
@@ -391,31 +391,31 @@
       }
     }
     -> here the Atm is not implementation the withdarw.
-    -> every child of it should implementation the withdarw.
+    -> every child of it should implement the withdarw.
     -> we cannot create the object for the Atm class directly.
 10.Interface 
 ====================================================================
-  - In java Interface defines what functionalities a class must provide, a class that implement interface must provice body for its abstract methods.
+  - In java Interface defines what functionalities a class must provide, a class that implement interface must provide body for its abstract methods.
         or
   - An interface defines set of rules that implementing classes must follow.
-  - one class can extend one class and along with implemet many interfaces.
-  - we can't create object for interface directly, but we can create object for interface indirecely using anonymous inner class.
+  - one class can extend one class and along with implement many interfaces.
+  - we can't create object for interface directly, but we can create object for interface indirectly using anonymous inner class.
   By default 
     1. all variables in interface     - public static final
     2. all methods in interface       - public abstract 
   -Interface allows methods with body(implementation) using java 8 and 9 features. Refer: InterfaceBody.java
-  useage.
-    ->imagine developing a payment system, we have different payment methods like UPI, Credit card, and Wallet.
+  usage.
+    ->imagine developing a Payment system, we have different Payment methods like UPI, Credit card, and Wallet.
     -> every method must provide the "pay()" functionality, so we create Payment interface and use pay() in it.,
-    -> so each payment methods must provide pay() functionality.
+    -> so each Payment methods must provide pay() functionality.
   Types
   ----------
   1. Normal Interface.
-  2. Functiolan Interface
+  2. Functional Interface
     -> also known as SAM(Single Abstract Method interface), which the interface contains only 1 method.
     -> mostly used in lambda expression.
-  3. marker Interace 
-    -> interface haveing (Nothing), no methodd, no constants.
+  3. marker Interface 
+    -> interface haveing (Nothing), no methods, no constants.
     -> mostly used in serialization( storing object data in disk).
     IMP
     class     - class          -  (extends)
@@ -424,16 +424,16 @@
     
     1. Normal Interface.
       Interface Payment{
-        vod pay(int amt);
+        void pay(int amt);
       }
-      class Upi implements payment{
+      class Upi implements Payment{
         public void pay(int amt){
-          System.out.println("payment through UPI":amt);
+          System.out.println("Payment through UPI":amt);
         }
       }
-      class Wallet implements payment{
+      class Wallet implements Payment{
         public void pay(int amt){
-          System.out.println("payment through Wallet":amt);
+          System.out.println("Payment through Wallet":amt);
         }
       }
       class Main{
@@ -443,21 +443,21 @@
         }
       }
     2. Functional Interface.
-      - functional interface is an interface that conatins only exactly one abstract method.
+      - functional interface is an interface that contains only exactly one abstract method.
       - the main aim of the functional interfaces is to achieve the lambda expressions in java.
       lambda expressions
       ------------------
         -> A Lambda Expression is a feature introduced in java 8,
-          that allows us to provice the implementation of a functional interface's abstract method
-          in a short and concise way, without creating a seperate class or writing an anonymous class.
+          that allows us to provide the implementation of a functional interface's abstract method
+          in a short and concise way, without creating a separate class or writing an anonymous class.
                   or
         -> Lambda Expressions help us to write less code when implementing interfaces that have only one abstract method.
         Refer :- Lambda.java file.
 11. enum(enumeration)
 ====================================================================
   - enum is a special datatype in java used to define a fixed set of named constants.
-  - enum is a special type of class whre each constaint is an instance of that class.
-  - in enum By deafult all the objects are created and managed by java(jvm).
+  - enum is a special type of class whre each constant is an instance of that class.
+  - in enum By default all the objects are created and managed by java(jvm).
   Refer:Enum.java
 12.Exception Handling (refer: java Exception.png)
 ====================================================================
@@ -484,34 +484,34 @@
         -> we must fix them before execution.
         ex:
         int age = "50";
-    2. Runtime Errors: Errors that occurs while the program is runnign.
+    2. Runtime Errors: Errors that occurs while the program is running.
         -> the program compiles successfully, but an error occurs during execution.
         ex: int a =20;
             int b= 0;
             int c = a/b; // ArithmeticException.
     3. Logical erros: the program runs successfully without showing errors, 
-        -> but the output is incorrect because our login/calculation is wrong.
+        -> but the output is incorrect because our logic/calculation is wrong.
         ex:
         int a = 20;
         int b = 20;
         int sum = a-b; // here we are substractin instead addition
     exampel errors:
-      1. StackOverFlowError: A method calls itself repeatedly until stack memory is exhausted.
-      2. OutOfMemoryError: JVM doesn't have enough memory to create new objects.(Delcaring arr size - 100cr elements)
+      1. StackOverflowError: A method calls itself repeatedly until stack memory is exhausted.
+      2. OutOfMemoryError: JVM doesn't have enough memory to create new objects.(Declaring arr size - 100cr elements)
       3. NoClassDefFoundError: JVM can't find a class that was available at compiletime but it is unavailable at run time
-        ex. we have two classes Calc, Main, After cimpilation both delete only Calc.class and run code.
-    IMP: We generally don't handle Errors using normal "Exception Handling" because they represnets serious  JVM Problems.
+        ex. we have two classes Calc, Main, After compilation both delete only Calc.class and run code.
+    IMP: We generally don't handle Errors using normal "Exception Handling" because they represent serious  JVM Problems.
   . Exceptions
   --------------------------------------
     - Exception is and unexpected situation that occurs while a program is running and interrupts(stops) it's normal flow.
-    - ie , someting goes wrong while executing  the program 
+    - ie , something goes wrong while executing  the program 
       ex;- ArrayIndexoutOfBounds, ArithmeticException, NullPointerException
     -Types 
       1. Checked Exceptions
       2. UnChecked Exceptions.
     1. Checked Exceptions.  refer: CheckedExcp.java
     ----------------------
-      -These are the exceptions that java checks during compilation.We must either handle them usint "try-catch" or delcare them usin throws.
+      -These are the exceptions that java checks during compilation.We must either handle themusing "try-catch" or declare them usin throws.
       -like the problems that might happen due to situations "outside the programmer's direct control".
       -to create User Define Checked exceptions we extend "Exception" class.
       ex: 
@@ -520,7 +520,7 @@
       
     2. UnChecked Exceptions. refer: UnCheckedExcp.java
     ------------------------
-      -These are the Exceptions that java does not force us to handle during compilation. theyt usually occur brcause of programmign mistakes.
+      -These are the Exceptions that java does not force us to handle during compilation. theyt usually occur because of programming mistakes.
       - like the problems that usually happen because of "mistakes in writing or executing the program".
       -to create User Define Checked exceptions we extend "RuntimeException" class.
       ex: 
@@ -538,24 +538,24 @@
                 }
               }catch(ArithmeticException e){
                 System.out.print(
-                  "Message"+ e.getMessage() // we will get messae ie (a value is less....).
-                  + e.printStakTrace()      // prints all the stack info.
+                  "Message"+ e.getMessage() // we will get message ie (a value is less....).
+                  + e.printStackTrace()      // prints all the stack info.
                 )
               }
             }
     2. throws: "throws" keyword is used in a method declaration to tell the caller that the method may produce an exception.
-                -> like we are informing the calling methods that an exception maight occur here, so it should handle it or pass it further.
+                -> like we are informing the calling methods that an exception might occur here, so it should handle it or pass it further.
     3. User Defined Execution:
-      - These are exceptions that we create ourselves to handle specific problems in our application that java's Built-in exceptions don't direcely represent.
+      - These are exceptions that we create ourselves to handle specific problems in our application that java's Built-in exceptions don't directly represent.
 13. Threads.
 ====================================================================
   - A thread is a small unit of execution in a program, It allows a program to perform multiple tasks concurrently.
     - Process         :- A program that is currently running.
     - Thread          :- A unit of execution within a process.
-    - Multhreading    :- Executing multiple threads within one program.
+    - Multithreading  :- Executing multiple threads within one program.
     - Concurrency     :- Multiple tasks make progress during overlaping periods. the CPU may switch between tasks.
-    - Parallelise     :- Acutally executing multiple tasks at the same time using multiple CPU cores.
-  1. Createing Threads.
+    - Parallelism     :- Actually executing multiple tasks at the same time using multiple CPU cores.
+  1. creating Threads.
     . By extending "Thread" class.
     . By implementing "Runnable" interface.
     1. Extending the Thread class
@@ -566,8 +566,8 @@
         }
       }
       class Main{
-        public static viod main(String []abc){
-          Tread t1 = new MyThread();
+        public static void main(String []abc){
+          Thread t1 = new MyThread();
           t1.start();
         }
       }
@@ -577,7 +577,7 @@
       -Runnable is an interface(contains only run() method) that represents a task that can be executed by a thread.
       -why we need interface?
         - java doesn't support multiple inheritance of class.
-        - supposw your clas already extends another class, you cannot additionally extend the "Thread" class.
+        - suppose your clas already extends another class, you cannot additionally extend the "Thread" class.
       ex: 
         class MyThread implements Runnable{
           public void run(){
@@ -585,7 +585,7 @@
           }
         }
         class Main{
-          public static viod main(String []abc){
+          public static void main(String []abc){
             MyThread t = new MyThread(); // Creating new task.
             Thread t1 = new Thread(t)    // Creates a Thread Object and gives it the task.
             t1.start();
@@ -597,11 +597,11 @@
     - java oficially defines 6 states
       1. NEW          :- Thread object is created but not started.
       2. RUNNABLE     ;- Thread is ready to run or currently running.
-      3. BLOCK        :- waiting to acquire a syncronized block.
+      3. BLOCK        :- waiting to acquire a synchronized block.
       4. TIMED_WAITING:- waiting for a specified amount of time.
       5. TERMINATED   : Thread has finished execution. 
-  3. Thread safety  : Refer- ThreadSafety.java
-    - we use "syncronized" to make thread safe,ie only one thread can acquire shared resources at a time.
+  3. Thread safetyy   : Refer- ThreadSafety.java
+    - we use "synchronized" to make thread safe,ie only one thread can acquire shared resources at a time.
   4. Important thread method
     Method                    | Purpose                                         | Example
     ----------------------------------------------------------------------------------------------------------
@@ -611,17 +611,17 @@
     join()                    | Waits for another thread to finish              | t1.join();
     wait()                    | Makes thread wait and releases lock             | wait();
     notify()                  | Wakes one waiting thread                        | notify();
-    notifyAll()               | Wakes up all waitign threads                    | notifyAll();
+    notifyAll()               | Wakes up all waiting threads                    | notifyAll();
     currentThread()           | Gets currently executing thread                 | Thread.currentThread();
     getName()                 | Gets thread name                                | t1.getName();
     setName()                 | Sets thread name                                | t1.setName("worker");
     getState()                | gets current thread states                      | t1.getState();
-    isAlive()                 | Checks wether thread is still running           | t1.isAlive();
+    isAlive()                 | Checks whether thread is still running           | t1.isAlive();
     interrupt()               | Interrupts a thread                             | t1.interrupt();
   
 14. Generics.
 ====================================================================
-  Instead of writing  seperate code for Integer, String, Double, etc,. we write one common code and specify the data type when using it.
+  Instead of writing  separate code for Integer, String, Double, etc,. we write one common code and specify the data type when using it.
     WITHOUT Generics
     ----------------
     ArrayList l = new ArrayList();
@@ -633,7 +633,7 @@
     ArrayList<Integer> l =new ArrayList<>();
     l.add(0);
     l.add(1);
-    Integer num = l.get(0); //Type safet.No unnecessary type casting.
+    Integer num = l.get(0); //Type safety.No unnecessary type casting.
   1. Generic class, method, variable and Bounded types - Refer: Generics.java
 15. Collection API(Framework).
 ====================================================================
@@ -645,9 +645,9 @@
       List (I)                        Queue (I)                           Set(I)
         |                               |                                  |
         |--ArrayList (c)                |--Priority Queue (c)              |--HashSet(c)
-        |--LinkedList (c)               |--Dequeue (I)                     |--LinkedHashSet(c)
+        |--LinkedList (c)               |--Deque (I)                     |--LinkedHashSet(c)
         |--Vector   (c)                       |--LinkedList (c)                   |--SortedSet(I)
-            |--Stack (c)                      |--ArrayDequeue (c)                 |--TreeSet(c)
+            |--Stack (c)                      |--ArrayDeque (c)                 |--TreeSet(c)
 
                                           Map
                                            |
@@ -656,7 +656,7 @@
                                            |--HashTable(c)
                                            |--Sortedmap(I)
                                                   |--TreeMap(c)
-  1. Iterable <Interfact>     Refer: IteratorInterface.java
+  1. Iterable <Interface>     Refer: IteratorInterface.java
     - Iterable is the root interface for the collection hierarchy.
     - it allows us to traverse elements one by one.
     - IMP methods
@@ -671,7 +671,7 @@
     addAll()                      - Adds another collection's elements  l.addAll(list);
     remove()                      - Removes an element.                 l.remove(10);
     removeAll()                   - Removes all matching elements
-                                    from another collection.            l.reomveAll(list);
+                                    from another collection.            l.removeAll(list);
     retainAll()                   - Keeps only common elements.         l.retainAll(list);
     contains()                    - Checks whether an element exists    l.contains(10);
     containsAll()                 - Checks whether all elements exists. l.containsAll(list);
@@ -680,7 +680,7 @@
                                     isEmpty                             l.isEmpty();
     clear()                       - Removes all elements.               l.clear();
     iterator()                    - Returns an iterator                 l.iterator();
-    toArray()                     - Converts collection into ana array  l.toArray();
+    toArray()                     - Converts collection into an array  l.toArray();
     
     2.1 List <Interface>          Refer: ListInterface.java
       - A List is used when we want to store elements in an ordere manner.
@@ -688,27 +688,27 @@
       - allows null in common implementation such as ArrayList and LinkedList.
       Important implementations 
         1. ArrayList      :- uses a Dynamic array internally. Fast random access using indexes.
-        2. LinkedList     :- Uses a DDl(doubly linked list) internally. supports insertion and deletion at both ends efficiently.
-        3. Vector         :- Dynamic Array implementation with syncronized methods.
+        2. LinkedList     :- Uses a Dll(doubly linked list) internally. supports insertion and deletion at both ends efficiently.
+        3. Vector         :- Dynamic Array implementation with synchronized methods.
           3.1 Stack       :- legacy LIFO implementation, Extends Vector.
       Imp common methods.
       Method                          Descrioption
       add(ind, ele)                   - Inserts element at a particular index.
-      get(ind)                        - Retrieves elemtnt at an index.
+      get(ind)                        - Retrieves element at an index.
       set(ind, ele)                   - Updates an element.
       remove(ind)                     - Removes element at an index.
       removeFirst(),21+               - Removes element at an index 0.
       removeLast(),21+                - Removes element at an last index.
-      indexOf(ele)                    - Returns first occurance index.
-      lastIndexOf(ele)                - Returns last occurance index.
+      indexOf(ele)                    - Returns firstoccurrence index.
+      lastIndexOf(ele)                - Returns lastoccurrence index.
       subList(from, to)               - Returns a view of a portion of the list.
       listIterator()                  - Returns a bidirectional iterator.
     2.2 Set <Interface>               Refer: SetInterface.java
       - A Set is used to store unique elements.
       - Does not allow duplicate eles, Does not support index-based access, Ordering depends on implementation.
-      Importnat implementations
+      Important implementations
         1. HashSet          :- Used hashing. no insertion order maintains.
-        2. LinkedHashSet    :- Maintains insertion order using a linked strucure.
+        2. LinkedHashSet    :- Maintains insertion order using a linked structure.
         3. TreeSet          :- Stores elements in sorted order using a tree structure.
       IMP common methods.
       Method                           Descrioption
@@ -722,7 +722,7 @@
       Important implementations
         1. LinkedList
         2. PriorityQueue
-        3. ArrayDequeue
+        3. ArrayDeque
       IMP methods
       Method                            Descrioption
       add()                           - Inserts and ele: throws exception if insertion fails.
@@ -730,13 +730,13 @@
       remove()                        - Removes and returns the head: throws exceptio if empty.
       poll()                          - Removes and return the head; returns null if empty.
       element()                       - Retrieves the head; throws exception if empty.
-      peek()                          - Retrieves the head; reutrns null if empty.
+      peek()                          - Retrieves the head; returns null if empty.
 
-      2.3.1 Dequeue <Interface>       Refer: DequeueInterface.java
-        - Dequeue means Double Ended Queue. 
-        - we can use Dequeue as Stack also. 
+      2.3.1 Deque <Interface>       Refer: DequeInterface.java
+        - Deque means Double Ended Queue. 
+        - we can use Deque as Stack also. 
         Important implementations
-          1. ArrayDequeue, LinkedList
+          1. ArrayDeque, LinkedList
         IMP Common methods
         Method                            Descrioption
         addFirst()                      - Inserts ele at begining.
@@ -756,7 +756,7 @@
     Important implementation
       1. HashMap            :- Stores key-value pair usign hashing. Don't have order.
       2. LinkedHashMap      :- Maintains insertion order by default.
-      3. HashTable          :- Legacy syncronized Map implementation. Does not allow null keys or values.
+      3. HashTable          :- Legacy synchronized Map implementation. Does not allow null keys or values.
       4. TreeMap            :- Stores entries sorted by keys. implements NavigableMap.
     IMP common methods
     methods                                 Descrioption
@@ -794,8 +794,8 @@
     Collections.min(l)              - Smallest element.
     collections.swap(l,i,j)         - Swaps two indexes.
     Collections.fill(l,x)           - Replaces all elements.
-    Collections.copy(d,s)           - Copies sourse into desination.
-    Collections.binarySearch(l,x)   - Searches sotred list.
+    Collections.copy(d,s)           - Copies source into desination.
+    Collections.binarySearch(l,x)   - Searches sortedlist.
     Collections.shuffle(l)          - Randomly rearranges.
     Collections.frequency(l,x)      - Counts occurrances.
 
@@ -806,7 +806,7 @@
   IMP common methods
   Method                              Descrioption
   ===================Intermediate==============================
-  filter()                            - Selects elemtnts              Refer: StreamFilter.java
+  filter()                            - Selects elements              Refer: StreamFilter.java
   map()                               - Transforms elements           Refer: StreamMap.java
   mapToInt()                          - Converts to IntStream
   mapToLong()                         - Converts to LongStream
@@ -832,44 +832,44 @@
   it helps reduce "NullPointerException" by making the absence of a value explicit.
   Imp common methods          Refer: OptionalClass.java
   Method                              Descrioption
-  of()                                - Creates Optiolnal with non-null value
+  of()                                - Creates Optional with non-null value
   ofNullable()                        - Allows null
   empty()                             - Creates empty Optional
   isPresent()                         - Checks value availability
-  ifPresent()                         - Executes action if presents.
+  ifPresent()                         - Executes action if present.
   orElse()                            - Provides default value.
   orElseThrow()                       - Throws exception if empty.
   map()                               - transforms the value
   filter()                            - Filters the value based on condition.
-17. Method References         Refer: MethodReff.java , StreamAPI.java
+17. Method References         Refer: MethodRef.java , StreamAPI.java
   - A Method Reference is a shorter way of writing a lambda Expression when the lambda simply calls an existing method.
   - it uses "::" operator, Ex:- ClassName::methodName.
   Types:                                    - syntax                  Example.
     1. static method                        - className::staticMethod   - Math::abs
     2. Instance method on an object         - object::method            - System.out::print 
-    3. Instance method of an arbiary object - ClassName::method         - String::toUppercase
+    3. Instance method of an arbitrary object - ClassName::method         - String::toUppercase
     4. Constructor reference                - ClassName::new            - ArrayList::new
 18. Sealed classes && Interfaces.     Refer: Sealed.java
   1. Sealed class 
-    - A Sealed class is a class that allows us to specify exactly which classec can inherit( extend) it.
+    - A Sealed class is a class that allows us to specify exactly which classes can inherit( extend) it.
       ex: sealed class Vehicle permits Car, Bike{...}
           final class Car extends Vehicle{...}
         - sealed        - Restricts which classes can inherit "Vehicle".
-        - permits       - Specifies which classes are allwed to inherit it.
+        - permits       - Specifies which classes are allowed to inherit it.
         - Car,Bike      - Only this classes are allowed to extend the "Vehicle"
     - Every permitted subclass must choose one of the these three options:
       1. final          - Cannot be inherited further
       2. sealed         - Can be inherited only by permitted classes.
-      3. non-sealed     - Removes the inheritance restricton.
+      3. non-sealed     - Removes the inheritance restriction.
   2. sealed Interface
-    - A sealed Interface is an interface that specifies exactly which class or interfaces are allowed to inplment or extend it.
-    - a subInteface must be sealed/ non-sealed.
+    - A sealed Interface is an interface that specifies exactly which class or interfaces are allowed to implement or extend it.
+    - a subinterface must be sealed/ non-sealed.
 19. record class
   - A record class is a special type of class in java used to store data.
   - java automatically generates the constructor, getter methods, equals(), hashCode(), and toString() methods.
   Ex: Refer RecordClass.java
     - record Student(String name, int age){};
-      - Record class  :- Mainly used for storing and transfering data with less code, and Can't be extended.
+      - Record class  :- Mainly used for storing and transferring data with less code, and Can't be extended.
       - Record fields :- automatically "private final"
       - Record objects:- immutable, if we want to change we need to create new obj.
       - we can add methods and constructors
@@ -881,23 +881,23 @@
   -> Mainly used while accepting the data from the frontend.
   -> and we can use it in spring boot controller:
     @PostMapping("/student")
-    public Student addStudetn(@RequestBody Studetn student){
+    public Student addStudent(@RequestBody Student student){
       return student;
     }
-    -> spring automatically covert incoming JSON into a record object.
+    -> spring automatically convert incoming JSON into a record object.
 
 20. Java.io Package
   - the java.io Package in java is used to perform the input/output operations.
     - Input: Reading data from a file, keyboard, or another source.
-    - Output: Writing data to a file, console or another deistination.
+    - Output: Writing data to a file, console or another destination.
   1. Important Classes
   Class                       Purpose
   -------------------------------------
   . File              :- Create, delete, and get information about files and directories.
   . FileWriter        :- Write text into a file.
   . FileReader        :- Reads text from a file.
-  . BufferWriter      :- Write text efficiently using buffering.
-  . BufferReader      :- Reading text efficiently using buffering.
+  . BufferedWriter    :- Write text efficiently using buffering.
+  . BufferedReader    :- Reading text efficiently using buffering.
   . PrintWriter       :- Write formatted text into a file.
   . IOException       :- Handles input/output exceptions.
   1. File      Refer: javaIoFile.java
@@ -906,7 +906,7 @@
     Method                  Purpose
     ---------------------------------------------------
     createNewFile()         :- Creates new file.
-    exists()                :- Checks wether the files exists.
+    exists()                :- Checks whether the files exists.
     getName()               :- Returns filename.
     getAbsolutePath()       :- Returns complete file path.
     length()                :- Returns file size in bytes.
@@ -918,9 +918,9 @@
     Imp methods
     Method                   Purpose
     ---------------------------------------------------
-    new FileWriter(file)        :- Creates a FileWriter to write data into file(overrides existing dats).
+    new FileWriter(file)        :- Creates a FileWriter to write data into file(overrides existing data).
     new FileWriter(file,true)   :- Creates a FileWriter to write data into file(preserve existing content).
-    write()                     :- Writes given text into the file, can't suppoort chanining.
+    write()                     :- Writes given text into the file, can't support chaining.
     append()                    :- Adds new text at the end of the existing content, can suppoort chaining like append().append()....
     flush()                     :- Forces any temporarily stored data to be written into the file immediately.
     close()                     :- Closes the FileWriter and releases its resources.
@@ -931,15 +931,15 @@
     --------------------------------------------------
     read()                  :- Reads 1 character at a time. Returns -1 when the file ends.
     close()                 :- close the file reader.
-    - to read entire content at onece se use static class,
+    - to read entire content at once se use static class,
     Files.readString(file_path)
     ex: Stirng content = Files.readString(path.of("demo.txt"));
                         (or)
         String content = Files.readString(file.toPath()); where file => File file = new File("demo.txt");
 
         Files.readAllLines(path) - Reads all lines into List<String>
-  4. BufferWriter     Refer: JavaIoBWriter.java
-  - BufferWriter is used to write text into a file efficiently by temporarily storing data in a memory buffer before sending it to file.
+  4. BufferedWriter     Refer: JavaIoBWriter.java
+  - BufferedWriter is used to write text into a file efficiently by temporarily storing data in a memory buffer before sending it to file.
     Imp methods
     Method                    Purpose
     -----------------------------------------------------  
@@ -947,7 +947,7 @@
     newLine()                 :- Adds a line Seperator.
     flush()                   :- Forces buffered data to the underlying writer.
     close()                   :- Flushes remaining data and closes the writer.
-  5. BufferReader     Refer: JavaIoBReader.java
+  5. BufferedReader     Refer: JavaIoBReader.java
   - Reads text from a file efficiently by temporarily storing data in a memory buffer instead of Reading directly character by character.
     Imp methods
     Method                      Returns               Purpose
@@ -955,16 +955,16 @@
     read()                      :- int            :- Reads one character.
     readLine()                  :- String         :- Reads one comeplete line as string.
     lines()                     :- Stream<String> :- Returns all lines as a stream.
-    Files.readString(path)      :- String         :- Reads entiere content at onece.
-    colse()                         -             :- Closes the reader.
-21. static and not-static block(intstace initialization block)    Refer: StaticInstanceBlock.java
+    Files.readString(path)      :- String         :- Reads entire content at once.
+    close()                         -             :- Closes the reader.
+21. static and not-static block(instance initialization block)    Refer: StaticInstanceBlock.java
   1. Static block
     - A static block is a block of code declared using the "static" keyword. It executes only once when the class is loaded into memory.
     - syntax:
       static{
         // code 
       }
-  - static block executs only once, when the class i initiallized.
+  - static block executes only once, when the class i initialized.
   2. Non-static block(Instance Initialization Block)
     - A non-static block is block without "static" keyword. 
     - syntax:
@@ -991,5 +991,5 @@
     - Defines how long an annotations is available.
     Retention       meaning
     SOURCE        Available only in source code.
-    CLASS         Stored in .cass file.
+    CLASS         Stored in .class file.
     RUNTIME       Available at runtime.
